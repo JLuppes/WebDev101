@@ -8,10 +8,8 @@ li {
 }
 
 body {
-  padding: 25px;
   background-color: white;
   color: black;
-  font-size: 25px;
 }
 
 .dark-mode {
@@ -61,3 +59,4 @@ a#button-1:hover img {
 }
 
 /* CSS additions from https://alvarotrigo.com/blog/10-cool-css-animations-to-add-to-your-website/  */
+/* Dark mode from https://www.w3schools.com/howto/howto_js_toggle_dark_mode.asp */
