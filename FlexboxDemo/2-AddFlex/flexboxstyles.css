@@ -1,0 +1,23 @@
+#title {
+    color: green;
+}
+
+form {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 800px;
+}
+.name {
+    flex-grow: 1;
+    flex-basis: 120px;
+}
+.email {
+    flex-grow: 3;
+    flex-basis: 170px;
+}
+button {
+    flex-grow: 1;
+    flex-basis: 70px;
+}
